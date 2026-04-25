@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-alerto-navy: #1a2e44;
+  --color-alerto-orange: #ff8c00;
+}

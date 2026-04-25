@@ -1,0 +1,15 @@
+/* Custom ALERTO variable overrides if needed */
+:root {
+  --alerto-navy: #1a2e44;
+  --alerto-orange: #ff8c00;
+}
+
+/* Ensure the body takes up the full screen */
+body,
+html,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
